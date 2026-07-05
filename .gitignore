@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.DS_Store
+src/main-v2-backup.jsx
+src/styles-v2-backup.css
+src/styles.css
